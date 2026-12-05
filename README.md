@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Suraj!
 
-### 🔐 Aspiring Cybersecurity Engineer | Security Enthusiast | Open to Internship Opportunities
+### 🔐 Aspiring Cybersecurity Engineer | Security Enthusiast
 
 Welcome to my GitHub profile! I'm passionate about cybersecurity, ethical hacking, and building tools that help make the digital world safer.
 
